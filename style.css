@@ -1,0 +1,46 @@
+body{
+    background-color: #eee8c8;
+    color: #b6b7b1;
+    font-family: arial;
+}
+h1{
+    color: #ff729c;
+}
+h2{
+    color: #ff729c;
+    font-family: serif;
+}
+p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    width: 200px;
+    height: 300px;
+    margin: 20px;
+    border:#ff729c 3px solid;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #ff729c;
+
+}
+button{
+    height: 25px;
+    width: 150px;
+    background-color: #ff729c ;
+    border: #a3a3a3 solid 3px;
+    border-radius: 8px;
+
+}

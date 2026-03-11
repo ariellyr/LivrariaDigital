@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Livros</title>
+    <link rel="stylesheet" href="livros.css" />
+  </head>
+  <body>
+    <h1>Livros</h1>
+    <form id="formLivros">
+      <label for="titulo">titulo</label>
+      <input type="text" id="titulo" />
+
+      <label for="codigo">codigo</label>
+      <input type="number" id="codigo" />
+
+      <label for="autor">autorid</label>
+      <input type="text" id="autorId" />
+
+      <label for="preco">preco</label>
+      <input type="number" id="preco" />
+
+      <select name="autor" id="autores" required></select>
+      <button id="enviar" type="submit">Enviar</button>
+    </form>
+    <div id="card"></div>
+
+    <script src="livros.js"></script>
+  </body>
+</html>
